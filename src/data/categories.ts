@@ -19,7 +19,7 @@ export const CATEGORIES: CategoryItem[] = [
     slug: 'earrings',
     name: 'Earrings',
     count: 30,
-    image: '/src/assets/images/hero_gold_earrings_1798040578599.jpg',
+    image: '/assets/solara/hero_gold_earrings_1798040578599.jpg',
     description: 'Luminous pearl drops, diamond hoops, and hammered statement silhouettes.',
   },
   {

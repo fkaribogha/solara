@@ -24,7 +24,7 @@ export function PageBanner({
       className={`relative w-full overflow-hidden border-b border-[#F2E9ED] ${className}`}
     >
       <SafeImage
-        src="/src/assets/images/banner_macro_blush_1798040583332.jpg"
+        src="/assets/solara/banner_macro_blush_1798040583332.jpg"
         alt={`${title} banner`}
         className="absolute inset-0 w-full h-full object-cover object-center"
       />

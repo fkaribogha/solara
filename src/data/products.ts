@@ -8,8 +8,8 @@ export const HERO_SLIDES = [
     subtitle: 'Bold and Beautiful Jewelries',
     ctaLabel: 'SHOP NOW',
     ctaLink: '/products',
-    image: '/src/assets/images/hero_pearls_pink_1798040579224.jpg',
-    thumbnail: '/src/assets/images/hero_pearls_pink_1798040579224.jpg',
+    image: '/assets/solara/hero_pearls_pink_1798040579224.jpg',
+    thumbnail: '/assets/solara/hero_pearls_pink_1798040579224.jpg',
     theme: 'pink' as const,
   },
   {
@@ -19,8 +19,8 @@ export const HERO_SLIDES = [
     subtitle: 'Handcrafted 18K Gold Teardrops',
     ctaLabel: 'EXPLORE EARRINGS',
     ctaLink: '/products?category=earrings',
-    image: '/src/assets/images/hero_gold_earrings_1798040578599.jpg',
-    thumbnail: '/src/assets/images/hero_gold_earrings_1798040578599.jpg',
+    image: '/assets/solara/hero_gold_earrings_1798040578599.jpg',
+    thumbnail: '/assets/solara/hero_gold_earrings_1798040578599.jpg',
     theme: 'dark' as const,
   },
   {
@@ -30,8 +30,8 @@ export const HERO_SLIDES = [
     subtitle: 'Signature Solitaire & Bridal Rings',
     ctaLabel: 'VIEW BRIDAL',
     ctaLink: '/products?category=rings',
-    image: '/src/assets/images/hero_diamond_ring_1798040579198.jpg',
-    thumbnail: '/src/assets/images/hero_diamond_ring_1798040579198.jpg',
+    image: '/assets/solara/hero_diamond_ring_1798040579198.jpg',
+    thumbnail: '/assets/solara/hero_diamond_ring_1798040579198.jpg',
     theme: 'dark' as const,
   },
 ];
@@ -42,7 +42,7 @@ export const PROMO_QUAD = [
     title: 'Limited Time Deals',
     ctaLabel: 'SHOP NOW',
     href: '/products?sale=true',
-    image: '/src/assets/images/promo_gold_medallion_1798040585082.jpg',
+    image: '/assets/solara/promo_gold_medallion_1798040585082.jpg',
   },
   {
     id: 'promo-2',
@@ -362,7 +362,7 @@ export const PRODUCTS: Product[] = [
     gallery: [
       '/assets/solara/prod_r1_c4.jpg',
       '/assets/solara/blog_main_3.jpg',
-      '/src/assets/images/hero_gold_earrings_1798040578599.jpg',
+      '/assets/solara/hero_gold_earrings_1798040578599.jpg',
     ],
     shortDescription:
       'Sculpted floral ear climbers sparkling with marquise crystals and golden beading.',
@@ -500,10 +500,10 @@ export const PRODUCTS: Product[] = [
     inStock: true,
     collections: ['top-rating', 'best-sellers'],
     image: '/assets/solara/prod_r2_c4.jpg',
-    hoverImage: '/src/assets/images/promo_gold_medallion_1798040585082.jpg',
+    hoverImage: '/assets/solara/promo_gold_medallion_1798040585082.jpg',
     gallery: [
       '/assets/solara/prod_r2_c4.jpg',
-      '/src/assets/images/promo_gold_medallion_1798040585082.jpg',
+      '/assets/solara/promo_gold_medallion_1798040585082.jpg',
     ],
     shortDescription:
       'Coordinated embossed medallion necklace and matching stud earrings in radiant 18K gold.',
@@ -675,10 +675,10 @@ export const PRODUCTS: Product[] = [
     inStock: true,
     collections: ['featured', 'top-rating'],
     image: '/assets/solara/prod_ornate_gemstone.jpg',
-    hoverImage: '/src/assets/images/banner_curated_looks_1798040581058.jpg',
+    hoverImage: '/assets/solara/banner_curated_looks_1798040581058.jpg',
     gallery: [
       '/assets/solara/prod_ornate_gemstone.jpg',
-      '/src/assets/images/banner_curated_looks_1798040581058.jpg',
+      '/assets/solara/banner_curated_looks_1798040581058.jpg',
     ],
     shortDescription:
       'Artisanal obsidian onyx and crystal statement collar crafted for red-carpet moments.',
@@ -867,8 +867,8 @@ export const PRODUCTS: Product[] = [
     inStock: true,
     collections: ['best-sellers'],
     image: '/assets/solara/customer_prod_2.jpg',
-    hoverImage: '/src/assets/images/banner_curated_looks_1798040581058.jpg',
-    gallery: ['/assets/solara/customer_prod_2.jpg', '/src/assets/images/banner_curated_looks_1798040581058.jpg'],
+    hoverImage: '/assets/solara/banner_curated_looks_1798040581058.jpg',
+    gallery: ['/assets/solara/customer_prod_2.jpg', '/assets/solara/banner_curated_looks_1798040581058.jpg'],
     shortDescription: 'Dramatic black crystal drop hoops and matching collar motif.',
     description:
       'Crafted with faceted jet-black gemstones framed in oxidized silver, Ebony Crystal Hoop brings commanding poise to formal attire.',

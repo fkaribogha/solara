@@ -21,7 +21,7 @@ export function CuratedLooksBanner() {
     <section className="relative w-full overflow-hidden bg-[#C2B5A7]">
       <div className="relative min-h-[460px] sm:min-h-[540px] lg:min-h-[600px] flex items-center">
         <SafeImage
-          src="/src/assets/images/banner_curated_looks_1798040581058.jpg"
+          src="/assets/solara/banner_curated_looks_1798040581058.jpg"
           alt="Model wearing Ornate Gemstone statement necklace"
           className="absolute inset-0 w-full h-full object-cover object-right md:object-center"
         />

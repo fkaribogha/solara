@@ -393,7 +393,7 @@ export function ProductsPage() {
             className="group relative aspect-[16/9] overflow-hidden bg-[#6E5F4E] block"
           >
             <SafeImage
-              src="/src/assets/images/promo_gold_medallion_1798040585082.jpg"
+              src="/assets/solara/promo_gold_medallion_1798040585082.jpg"
               alt="Curated For All Events"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
@@ -417,7 +417,7 @@ export function ProductsPage() {
             className="group relative aspect-[16/9] overflow-hidden bg-[#3A281D] block"
           >
             <SafeImage
-              src="/src/assets/images/hero_gold_earrings_1798040578599.jpg"
+              src="/assets/solara/hero_gold_earrings_1798040578599.jpg"
               alt="The Perfect Look For You"
               className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
             />

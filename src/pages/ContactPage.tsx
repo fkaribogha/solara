@@ -71,7 +71,7 @@ export function ContactPage() {
           </div>
           <div className="aspect-[16/10] bg-[#EAEAEA] overflow-hidden shadow-lg">
             <SafeImage
-              src="/src/assets/images/banner_curated_looks_1798040581058.jpg"
+              src="/assets/solara/banner_curated_looks_1798040581058.jpg"
               alt="Solara fine jewelry concierge"
               className="w-full h-full object-cover object-top"
             />
