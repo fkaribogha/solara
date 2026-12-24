@@ -204,7 +204,7 @@ export function Footer() {
       {/* Bottom Copyright + Payment Badges */}
       <div className="max-w-[1366px] mx-auto px-4 sm:px-6 lg:px-10 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[13px] text-[#666666]">
         <p className="text-center sm:text-left">
-          © 2027 Design and Created by{' '}
+          © 2026 Designed and Created by{' '}
           <Link
             to="/contact"
             className="font-semibold text-[#111111] underline underline-offset-4"

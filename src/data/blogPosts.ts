@@ -24,8 +24,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'solara-free-engagement-guide',
     title: 'Solara Free Engagement Guide',
     category: 'Bridal Jewelry',
-    date: 'January 01 2027',
-    shortDate: 'JAN 01, 2027',
+    date: 'December 22 2026',
+    shortDate: 'DEC 22, 2026',
     excerpt:
       'Choosing a ring that mirrors a lifetime of devotion starts with clarity on cut, proportion, and precious metal tones that flatter every hand.',
     content: [
@@ -44,8 +44,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'the-ultimate-wedding-jewelry-gift-guide',
     title: 'The Ultimate Wedding Jewelry Gift Guide',
     category: 'Diamonds',
-    date: 'January 02 2027',
-    shortDate: 'JAN 02, 2027',
+    date: 'December 20  2026',
+    shortDate: 'DEC 20, 2026',
     excerpt:
       'From heirloom bow pendants to luminous layered chains, discover thoughtfully matched gifts for brides, bridesmaids, and cherished wedding guests.',
     content: [
@@ -64,8 +64,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'how-to-style-statement-gold-hoops',
     title: 'How To Start An Online Jewelry Business',
     category: 'Earrings',
-    date: 'January 03 2027',
-    shortDate: 'JAN 03, 2027',
+    date: 'December 23  2026',
+    shortDate: 'DEC 23, 2026',
     excerpt:
       'Inside the craft of curating cohesive fine jewelry collections, natural macro photography, and building trust with discerning modern collectors.',
     content: [
@@ -84,8 +84,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'caring-for-freshwater-pearls',
     title: 'Timeless Care Rituals for Freshwater Pearls',
     category: 'Pearls',
-    date: 'January 06 2027',
-    shortDate: 'JAN 06, 2027',
+    date: 'December 23  2026',
+    shortDate: 'DEC 23, 2026',
     excerpt:
       'Keep your layered pearl strands radiant for generations with simple last-on, first-off dressing rituals and soft silk storage habits.',
     content: [
@@ -103,8 +103,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'organizing-your-travel-jewelry-case',
     title: 'Art of Packing Fine Jewelry for Destination Trips',
     category: 'Storage Tips',
-    date: 'January 10 2027',
-    shortDate: 'JAN 10, 2027',
+    date: 'December 23  2026',
+    shortDate: 'DEC 23, 2026',
     excerpt:
       'Tangle-free chain tricks, compact suede rolls, and curated capsule pairings that keep your favorite gold pieces gleaming on the road.',
     content: [
@@ -122,8 +122,8 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'layering-gold-chains-with-confidence',
     title: 'Effortless Layering: Balancing Length and Texture',
     category: 'Bridal Jewelry',
-    date: 'January 14 2027',
-    shortDate: 'JAN 14, 2027',
+    date: 'December 24  2026',
+    shortDate: 'DEC 24, 2026',
     excerpt:
       'Master the art of combining paperclip links, pearl chokers, and coin medallions for dimensional elegance from morning to midnight.',
     content: [

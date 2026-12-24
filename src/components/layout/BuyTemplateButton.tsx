@@ -6,7 +6,7 @@ export function BuyTemplateButton() {
       href={BUY_TEMPLATE_URL}
       target="_blank"
       rel="noreferrer"
-      aria-label="Buy this template for ₦450,000"
+      aria-label="Buy this template for ₦350,000"
       className="group fixed right-0 bottom-20 md:bottom-auto md:top-[58%] md:-translate-y-1/2 z-[45] flex flex-col items-start gap-0.5 pl-4 pr-3.5 py-2.5 md:pl-5 md:pr-5 md:py-3 rounded-l-full bg-black/80 hover:bg-black/95 backdrop-blur-md border border-r-0 border-white/20 text-white shadow-[0_12px_32px_rgba(0,0,0,0.28)] transition-all duration-300 hover:pr-6"
     >
       <div className="flex items-center gap-2">
@@ -26,7 +26,7 @@ export function BuyTemplateButton() {
         </span>
       </div>
       <span className="pl-2 md:pl-3 text-[14px] md:text-[16px] font-medium tracking-[0.14em] tabular-nums text-white/95">
-        ₦450,000
+        ₦350,000
       </span>
     </a>
   );
